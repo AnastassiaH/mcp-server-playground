@@ -6,6 +6,7 @@ import * as z from "zod/v4";
 const orders: Record<string, { status: string; item: string; delivery: string }> = {
   "4512": { status: "У дорозі", item: "Кросівки", delivery: "Нова пошта" },
   "4513": { status: "Доставлено", item: "Рюкзак", delivery: "Укрпошта" },
+  "4514": { status: "У дорозі", item: "Навушники", delivery: "Нова пошта" },
 };
 
 // Відповідь інструмента в форматі MCP
